@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/header.svg" width="100%" alt="Abdallah Elshenawy, transportation safety and traffic operations research. Animated time-space diagram of vehicles queuing and discharging at a traffic signal."></p>
 
 <p align="center"><a href="assets/Abdallah_Elshenawy_CV.pdf"><img src="assets/btn-cv.svg" height="42" alt="Curriculum vitae (PDF)"></a>
-<a href="https://www.linkedin.com/in/abdallah-elshenawy-9475a6201/"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/abdallah-elshenawy-m-sc-9475a6201/"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>
 <a href="https://orcid.org/0009-0005-9501-7052"><img src="assets/btn-orcid.svg" height="42" alt="ORCID"></a>
 <a href="mailto:shenawyyy@vt.edu"><img src="assets/btn-email.svg" height="42" alt="Email"></a></p>
 
