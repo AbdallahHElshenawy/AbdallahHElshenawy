@@ -19,40 +19,42 @@ I am an M.S. student in civil engineering (transportation) at Virginia Tech and 
 
 The thesis develops a pipeline that computes intersection measures of effectiveness from vehicle trajectory data and checks each one before use. [Read the thesis on VTechWorks](https://hdl.handle.net/10919/144094).
 
-## Thesis papers
+## Research code
 
-### 1. Assessing the reliability of camera-derived vehicle trajectory data for performance measures and microsimulation calibration
+<p align="center">
+<img src="assets/code-safety.svg" width="400" alt="Intersection safety screening. Data: California HSIS crash records. Methods: Negative binomial safety performance functions. Code available on request.">
+<img src="assets/code-moes.svg" width="400" alt="Intersection measures from trajectories. Data: Trajectories in BSM format. Methods: Movement classification and performance measures. Code available on request.">
+<img src="assets/code-peachtree.svg" width="400" alt="NGSIM Peachtree Street measures. Data: NGSIM, five signalized intersections. Methods: Corridor partition, delay and saturation flow. Code available on request.">
+<img src="assets/code-us101.svg" width="400" alt="US-101 trajectory processing. Data: NGSIM freeway trajectories. Methods: Kernel smoothing and physical consistency checks. Code available on request.">
+</p>
 
-Accepted for presentation at TRB 2027; under review at *Transportation Research Record*. Code available on request.
+## Publications and manuscripts
+
+<p align="center">
+<img src="assets/pub-camera.svg" width="400" alt="Assessing the reliability of camera-derived vehicle trajectory data for performance measures and microsimulation calibration. Accepted: TRB 2027; Under review: TRR.">
+<img src="assets/pub-signal.svg" width="400" alt="Comparison of LDR and Webster-Cobb signal timing optimization for actuated and fixed-time control using modeling and empirical data. Accepted: TRB 2027; Under review: TRR.">
+<img src="assets/pub-peachtree.svg" width="400" alt="An end-to-end pipeline for extracting intersection measures of effectiveness from vehicle trajectory data: application to the NGSIM Peachtree Street corridor. Submitted: Sensors, 2026.">
+<a href="https://doi.org/10.3390/su17135785"><img src="assets/pub-crumb.svg" width="400" alt="Crumb rubber and low-density polyethylene modified asphalt pavement assessment: a mechanical, environmental, and life cycle cost analysis study. Published: Sustainability, 2025."></a>
+<img src="assets/pub-concrete.svg" width="400" alt="Examining the viability of sustainable concrete reconstruction in post-conflict areas. Conference: CSCE, 2025.">
+<img src="assets/pub-fatigue.svg" width="400" alt="Evaluating the fatigue resistance of sustainable modified binder blends. Conference: CSCE, NCUR, EURECA, 2025.">
+</p>
+
+<details>
+<summary>Summaries of the thesis papers</summary>
+
+**Assessing the reliability of camera-derived vehicle trajectory data for performance measures and microsimulation calibration**
 
 The pipeline is applied to two hours of camera-derived trajectories at an actuated intersection in Blacksburg, Virginia. Counts, peak hour factor, free-flow speed and standstill spacing passed independent checks. Saturation flow rate did not, because only one of eight lanes had enough accepted headways. Noise in the GPS-derived speed inflated stops per vehicle.
 
-### 2. Comparison of LDR and Webster-Cobb signal timing optimization for actuated and fixed-time control using modeling and empirical data
-
-Accepted for presentation at TRB 2027; under review at *Transportation Research Record*.
+**Comparison of LDR and Webster-Cobb signal timing optimization for actuated and fixed-time control using modeling and empirical data**
 
 VISSIM and INTEGRATION models are calibrated with the measures that passed, then used to compare the Laguna-Du-Rakha (LDR) and Webster-Cobb methods at 18 demand levels. The two gave similar delay below a critical flow ratio of about 0.5. At 0.97, Webster-Cobb delay was 69% higher than LDR delay under actuated control and more than twice as high under fixed-time control.
 
-### 3. An end-to-end pipeline for extracting intersection measures of effectiveness from vehicle trajectory data: application to the NGSIM Peachtree Street corridor
-
-Submitted to *Sensors*, 2026. Code available on request.
+**An end-to-end pipeline for extracting intersection measures of effectiveness from vehicle trajectory data: application to the NGSIM Peachtree Street corridor**
 
 The pipeline is extended to five intersections in Atlanta, Georgia, with a corridor partition that gives each approach its own spillback and discharge lengths. Control delay ranged from 3.7 to 33.0 s and saturation flow rate from 1329 to 1863 veh/h/ln.
 
-## Other research code
-
-Code available on request.
-
-| Project | Data | Methods |
-|---|---|---|
-| Intersection safety screening | California HSIS | Negative binomial safety performance functions |
-| US-101 trajectory processing | NGSIM | Kernel smoothing and physical consistency checks |
-
-## Published work
-
-- Crumb rubber and low-density polyethylene modified asphalt pavement assessment: a mechanical, environmental, and life cycle cost analysis study. [*Sustainability*, 2025](https://doi.org/10.3390/su17135785).
-- Examining the viability of sustainable concrete reconstruction in post-conflict areas. CSCE, 2025.
-- Evaluating the fatigue resistance of sustainable modified binder blends. CSCE, NCUR and EURECA, 2025.
+</details>
 
 ## Research interests
 
