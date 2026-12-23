@@ -1,17 +1,14 @@
-# Abdallah Elshenawy
+<p align="center"><img src="assets/header.svg" width="100%" alt="Abdallah Elshenawy, transportation safety and traffic operations research. Animated time-space diagram of vehicles queuing and discharging at a traffic signal."></p>
 
-**Transportation safety and traffic operations research**
+<p align="center"><a href="https://orcid.org/0009-0005-9501-7052">ORCID</a> | <a href="https://www.linkedin.com/in/abdallah-elshenawy-9475a6201/">LinkedIn</a> | <a href="mailto:shenawyyy@vt.edu">shenawyyy@vt.edu</a></p>
 
-M.S. student in civil engineering (transportation) at Virginia Tech and graduate research assistant at the Virginia Tech Transportation Institute.
+## About
 
-[ORCID](https://orcid.org/0009-0005-9501-7052) | [LinkedIn](https://www.linkedin.com/in/abdallah-elshenawy-9475a6201/) | [shenawyyy@vt.edu](mailto:shenawyyy@vt.edu)
+I am an M.S. student in civil engineering (transportation) at Virginia Tech and a graduate research assistant at the Virginia Tech Transportation Institute. I use vehicle trajectories, crash records and simulation to study how signalized intersections and freeways perform and where they put road users at risk.
 
-## Research interests
+## Research workflow
 
-- Road safety and crash modeling
-- Traffic flow, operations and signal control
-- Vehicle trajectory data, connected and automated vehicles
-- Traffic simulation and machine learning for transportation
+<p align="center"><img src="assets/workflow.svg" width="100%" alt="Data (trajectories, crash records, signal timing), then processing, then modeling, then decisions on site screening and signal timing."></p>
 
 ## Current projects
 
@@ -33,6 +30,13 @@ M.S. student in civil engineering (transportation) at Virginia Tech and graduate
 - An end-to-end pipeline for extracting intersection measures of effectiveness from vehicle trajectory data: application to the NGSIM Peachtree Street corridor. Submitted to *Sensors*, 2026.
 - Assessing the reliability of camera-derived vehicle trajectory data for performance measures and microsimulation calibration. TRB 2027; submitted to *Transportation Research Record*.
 - Comparison of LDR and Webster-Cobb signal timing optimization for actuated and fixed-time control using modeling and empirical data. TRB 2027; submitted to *Transportation Research Record*.
+
+## Research interests
+
+- Road safety and crash modeling
+- Traffic flow, operations and signal control
+- Vehicle trajectory data, connected and automated vehicles
+- Traffic simulation and machine learning for transportation
 
 ## Education
 
