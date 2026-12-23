@@ -17,7 +17,7 @@ I am an M.S. student in civil engineering (transportation) at Virginia Tech and 
 
 *Extracting Intersection Measures of Effectiveness from Vehicle Trajectory Data for Traffic Model Calibration and Traffic Signal Timing Evaluation and Optimization.* Virginia Tech, defended November 2026. Chair: Hesham A. Rakha. Committee: Mohamed Farag and Md Sami Hasnine.
 
-The thesis develops a pipeline that computes intersection measures of effectiveness from vehicle trajectory data and checks each one before use. The VTechWorks link will be added when the repository releases it.
+The thesis develops a pipeline that computes intersection measures of effectiveness from vehicle trajectory data and checks each one before use. [Read the thesis on VTechWorks](https://hdl.handle.net/10919/144094).
 
 ## Thesis papers
 
