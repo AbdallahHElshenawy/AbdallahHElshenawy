@@ -23,7 +23,7 @@ The thesis develops a pipeline that computes intersection measures of effectiven
 
 ### 1. Assessing the reliability of camera-derived vehicle trajectory data for performance measures and microsimulation calibration
 
-Accepted for presentation at TRB 2027; under review at *Transportation Research Record*. [Code](https://github.com/AbdallahHElshenawy/intersection-trajectory-moes)
+Accepted for presentation at TRB 2027; under review at *Transportation Research Record*. Code available on request.
 
 The pipeline is applied to two hours of camera-derived trajectories at an actuated intersection in Blacksburg, Virginia. Counts, peak hour factor, free-flow speed and standstill spacing passed independent checks. Saturation flow rate did not, because only one of eight lanes had enough accepted headways. Noise in the GPS-derived speed inflated stops per vehicle.
 
@@ -35,16 +35,18 @@ VISSIM and INTEGRATION models are calibrated with the measures that passed, then
 
 ### 3. An end-to-end pipeline for extracting intersection measures of effectiveness from vehicle trajectory data: application to the NGSIM Peachtree Street corridor
 
-Submitted to *Sensors*, 2026. [Code](https://github.com/AbdallahHElshenawy/ngsim-peachtree-moes)
+Submitted to *Sensors*, 2026. Code available on request.
 
 The pipeline is extended to five intersections in Atlanta, Georgia, with a corridor partition that gives each approach its own spillback and discharge lengths. Control delay ranged from 3.7 to 33.0 s and saturation flow rate from 1329 to 1863 veh/h/ln.
 
 ## Other research code
 
+Code available on request.
+
 | Project | Data | Methods |
 |---|---|---|
-| [Intersection safety screening](https://github.com/AbdallahHElshenawy/intersection-safety-screening) | California HSIS | Negative binomial safety performance functions |
-| [US-101 trajectory processing](https://github.com/AbdallahHElshenawy/ngsim-us101-trajectory-processing) | NGSIM | Kernel smoothing and physical consistency checks |
+| Intersection safety screening | California HSIS | Negative binomial safety performance functions |
+| US-101 trajectory processing | NGSIM | Kernel smoothing and physical consistency checks |
 
 ## Published work
 
