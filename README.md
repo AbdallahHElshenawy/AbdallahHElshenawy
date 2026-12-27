@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/banner.svg" width="100%" alt="Abdallah Elshenawy, traffic operations, road safety and trajectory data. Animated time-space diagram of vehicles queuing and discharging at a traffic signal."></p>
 
-<p align="center"><a href="https://cdn.jsdelivr.net/gh/AbdallahHElshenawy/AbdallahHElshenawy@main/assets/Abdallah_Elshenawy_CV.pdf"><img src="assets/btn-cv.svg" height="36" alt="Curriculum vitae (PDF)"></a>
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/AbdallahHElshenawy/AbdallahHElshenawy@main/assets/Abdallah_Elshenawy_CV.pdf"><img src="assets/btn-cv-short.svg" height="36" alt="Curriculum vitae (PDF)"></a>
 <a href="https://www.linkedin.com/in/abdallah-elshenawy-m-sc-9475a6201/"><img src="assets/btn-linkedin.svg" height="36" alt="LinkedIn"></a>
 <a href="https://orcid.org/0009-0005-9501-7052"><img src="assets/btn-orcid.svg" height="36" alt="ORCID"></a>
 <a href="https://scholar.google.com/citations?user=4z3f_QMAAAAJ&hl=en"><img src="assets/btn-scholar.svg" height="36" alt="Google Scholar"></a>
