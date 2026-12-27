@@ -3,6 +3,7 @@
 <p align="center"><a href="assets/Abdallah_Elshenawy_CV.pdf"><img src="assets/btn-cv.svg" height="42" alt="Curriculum vitae (PDF)"></a>
 <a href="https://www.linkedin.com/in/abdallah-elshenawy-m-sc-9475a6201/"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>
 <a href="https://orcid.org/0009-0005-9501-7052"><img src="assets/btn-orcid.svg" height="42" alt="ORCID"></a>
+<a href="https://scholar.google.com/citations?user=4z3f_QMAAAAJ&hl=en"><img src="assets/btn-scholar.svg" height="42" alt="Google Scholar"></a>
 <a href="mailto:shenawyyy@vt.edu"><img src="assets/btn-email.svg" height="42" alt="Email"></a></p>
 
 ## About
